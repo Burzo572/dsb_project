@@ -2,8 +2,79 @@
 
 **Daily flood-label prediction using environmental observations from the preceding three days**
 
-> **Project status:** exploratory EDA and initial classification experiments. This is an educational data-science project, **not** an operational flood-warning service.
+>## Executive Summary
 
+This Data Science Capstone Project explores flood risk prediction
+in Bangladesh through exploratory data analysis, statistical
+analysis, time series classification and machine learning.
+
+The original dataset contains 839,340 records across 30 monitoring
+stations. The analysis focuses on environmental variables,
+including rainfall, soil moisture and river discharge, with
+particular attention to two stations within the Brahmaputra–Jamuna
+river system.
+
+The project covers the complete analytical workflow, from raw
+data exploration and preprocessing to feature engineering,
+predictive modelling, model evaluation and interpretation.
+
+### Key Results
+
+The final modelling phase extended the initial 24-hour analysis
+to include 48-hour and 72-hour flood prediction labels, using
+chronological validation and multiple classification approaches.
+
+The following results were obtained for the 48-hour Logistic
+Regression model at Bahadurabad (SW90) using 2024 test data.
+
+| Performance Metric | Default Threshold | Optimised Threshold |
+|---|---:|---:|
+| Decision Threshold | 0.50 | 0.20 |
+| Recall | 33.3% | 75.0% |
+| Precision | 30.8% | 28.1% |
+| F1-Score | 0.320 | 0.409 |
+| Positive Days Detected | 4/12 | 9/12 |
+| Onsets Detected | 1/5 | 4/5 |
+| False Alarms | 9 | 23 |
+
+The optimised threshold was selected using 2023 validation data.
+
+### Main Findings
+
+- Lowering the classification threshold improved recall while
+  increasing the number of false alarms.
+- High accuracy can be misleading when analysing imbalanced datasets.
+- Including additional monitoring stations did not consistently
+  improve predictive performance.
+- More complex machine learning models did not always outperform
+  simpler classification methods.
+- Data quality, temporal alignment and label reliability remain
+  important factors in flood prediction.
+
+### Technologies and Tools
+
+Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn |
+Jupyter Notebook | Google Colab | GitHub
+
+### Project Navigation
+
+- [Exploratory Data Analysis and Visualizations](EDA/CapStone_Project_Janko_EDA.ipynb)
+- [Final Machine Learning Model](model/Model_Janko_Final.ipynb)
+- [Initial 24-hour Model](model/Modeling_Capstone_Project_Janko_with_flood24h.ipynb)
+- [48-hour Model](model/Modeling_Capstone_Project_Janko_with48hflood.ipynb)
+- [Additional Model Experiments](Testing_Models/)
+- [Datasets](data/)
+
+> This is an educational and exploratory Data Science project.
+> Results refer to historical dataset labels and do not establish
+> verified operational flood-warning capabilities.
+
+The following sections document the original dataset, exploratory
+analysis, feature engineering and initial 24-hour modelling
+experiments. The final notebook contains the extended analysis
+and updated results presented above.
+
+---
 ## 1. Project question and objective
 
 **Can measurements from the previous three days help predict whether a flood will be reported at SW90 (Bahadurabad) during the following 24 hours?**
