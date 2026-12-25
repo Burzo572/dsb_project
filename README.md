@@ -2,7 +2,7 @@
 
 **Daily flood-label prediction using environmental observations from the preceding three days**
 
->## Executive Summary
+## Executive Summary
 
 This Data Science Capstone Project explores flood risk prediction
 in Bangladesh through exploratory data analysis, statistical
@@ -341,11 +341,6 @@ No original `flood_within_24h` labels were changed. The separate notebook audit 
 6. Keep windows targeting dates through Dec 31, 2024, make a **chronological** 70/30 split and fit Logistic Regression (`StandardScaler` fitted on train) and Random Forest (no scaler).
 7. Evaluate on the same windows, compute the June–August seasonal baseline and compare Precision, Recall, F1, confusion matrices and false alarms.
 8. Review data-quality anomalies separately and **do not overwrite** the source target based on model disagreements.
-
-Suggested notebook names (actual location may vary by repository organization):
-
-- EDA: `CapStoneProjectJankoBurzanovicEDA_Explained.ipynb`
-- Modeling: `Modeling_Capstone_Project_Janko.ipynb` (and/or the annotated edition)
 
 ### Minimal dependencies
 
